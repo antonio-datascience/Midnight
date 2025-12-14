@@ -1,1 +1,1 @@
-# Midnight
+# Midnight - World of Warcraft
